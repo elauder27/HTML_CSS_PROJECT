@@ -1,0 +1,192 @@
+.header{
+    height: 55px; 
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 100;
+
+    background-color: white;
+    border-bottom-width:1px ;
+    border-bottom-style: solid;
+    border-bottom-color: rgb(230, 229, 229);
+
+    display: flex;
+    flex-direction: row;
+  justify-content: space-between;
+
+} 
+
+
+.search-bar{ 
+    flex: 1; 
+    height: 35px;
+    font-size: 20px;
+    border-width: 1px;
+    border-style: solid;
+     padding-left: 20px;
+     border-color: rgb(194, 193, 193);
+     border-radius: 1px;
+     box-shadow: inset 1px 2px 3px rgba(0, 0, 0, 0.04);
+width: 0;
+}
+
+.search-bar::placeholder{
+    font-size: 16px;
+    
+}
+
+
+
+.hamburger-menu{
+    height: 25px;
+    margin-left: 24px;
+    margin-right: 24px;
+}
+
+.youtube-logo{
+    height: 22px;
+}
+
+.search-button{
+    height: 39px;
+    width: 70px;
+    background-color: rgb(238, 238, 238);
+    border-color: rgb(194, 193, 193);
+    border-width: 1px;
+    border-style: solid;
+     margin-left: -1px;
+    margin-right: 10px;
+    border-radius: 2px;
+}
+
+.search-button .tooltip,
+.voice-search-button .tooltip,
+.upload-icon-container .tooltip,
+.apps-icon-container .tooltip,
+.notifications-icon-container .tooltip{
+    font-family: Roboto, arial;
+    position: absolute;
+    background-color: gray;
+    color: white;
+    padding-top: 4px;
+    padding-bottom: 4px;
+    padding-left: 8px;
+    padding-right: 8px;
+    border-radius: 2px;
+    font-size: 12px;
+    bottom:-30px; 
+    opacity: 0;
+    pointer-events: none;
+    white-space: nowrap;
+    transition: opacity 0.15s;
+}
+
+.search-button:hover .tooltip,
+.voice-search-button:hover .tooltip,
+.upload-icon-container:hover .tooltip,
+.apps-icon-container:hover .tooltip,
+.notifications-icon-container:hover .tooltip{
+    opacity: 1;
+}
+
+
+.search-button,
+.voice-search-button,
+.upload-icon-container,
+.apps-icon-container,
+.notifications-icon-container {
+   position: relative;  
+   display: flex;
+   justify-content: center;
+   align-items: center;
+}
+
+.voice-search-button{
+    height: 42px;
+    width: 42px;
+    border-radius: 21px;
+    border: none;
+    background-color: rgb(245, 244, 244);
+}
+
+
+
+.search-icon{
+    height: 25px;
+   
+}
+
+.voice-search-icon{
+    height: 24px;
+   
+
+}
+
+.upload-icon{
+    height: 25px;
+    padding-right: 6px;
+    
+    
+}
+
+.apps-icon{
+    height:25px ;
+margin-right: 3px;
+}
+
+.profile-picture{
+   margin-right: 3px;
+   margin-left: 3px;
+}
+
+.notifications-icon{
+height: 23px;
+
+
+}
+.notifications-icon-container{
+    position: relative;
+}
+
+.notifications-count{
+    position: absolute;
+    top:-4px;
+    right: -4px;
+
+    background-color: rgb(200, 0, 0);
+    color: white;
+    font-size: 11px;
+    font-family: 'Roboto', arial;
+    padding-left: 5px;
+    padding-right: 5px;
+    padding-top: 2px;
+    padding-bottom: 2px;
+    border-radius: 10px;
+}
+
+.left-section{
+    display: flex;
+    align-items: center;
+}
+
+
+.middle-section{
+    display: flex;
+    flex: 1;
+    margin-right: 70px;
+    margin-right: 35px;
+    max-width: 500px;
+    align-items: center;
+}
+
+
+.right-section{
+  width: 250px;  
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-right:10px ;
+    flex-shrink: 0;
+    
+}
